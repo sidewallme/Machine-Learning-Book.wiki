@@ -10,10 +10,10 @@ Welcome to the Machine-Learning-Book wiki!
 
 
 ***
-Topics: 
+**Topics:** 
 ### [Decision Trees](https://github.com/sidewallme/Machine-Learning-Book/wiki/Decision-Trees)    
 
 
 ***
-List of Resources:
+**List of Resources:  **
 [Best Machine Learning Resources for Getting Started](http://machinelearningmastery.com/best-machine-learning-resources-for-getting-started/)  
