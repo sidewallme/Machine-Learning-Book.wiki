@@ -15,5 +15,5 @@ Welcome to the Machine-Learning-Book wiki!
 
 
 ***
-**List of Resources:  **
+**List of Resources:**  
 [Best Machine Learning Resources for Getting Started](http://machinelearningmastery.com/best-machine-learning-resources-for-getting-started/)  
