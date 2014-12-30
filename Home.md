@@ -1,6 +1,9 @@
 Welcome to the Machine-Learning-Book wiki!
 
 ***
+[The Discipline of Machine Learning](http://www.cs.cmu.edu/~tom/pubs/MachineLearning.pdf) by Tom M. Mitchell
+  
+***
 Machine Learning Course websites  
 * UBC: [CPSC 540](http://www.cs.ubc.ca/~nando/540-2013/index.html)  
 
