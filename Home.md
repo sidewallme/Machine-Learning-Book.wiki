@@ -10,7 +10,7 @@ Welcome to the Machine-Learning-Book wiki!
 
 
 ***
-**Textbooks**
+**Textbooks**  
 [Introduction to Machine Learning](http://ai.stanford.edu/~nilsson/MLBOOK.pdf) Draft of Incomplete Notes by Nils J. Nilsson   
 
 ***
