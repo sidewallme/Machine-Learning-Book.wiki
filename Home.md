@@ -10,6 +10,10 @@ Welcome to the Machine-Learning-Book wiki!
 
 
 ***
+**Textbooks**
+[Introduction to Machine Learning](http://ai.stanford.edu/~nilsson/MLBOOK.pdf) Draft of Incomplete Notes by Nils J. Nilsson   
+
+***
 **Topics:** 
 ### [Decision Trees](https://github.com/sidewallme/Machine-Learning-Book/wiki/Decision-Trees)    
 
