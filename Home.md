@@ -24,5 +24,5 @@ Welcome to the Machine-Learning-Book wiki!
 
 
 ***
-MC:
+MC:  
 [How to Build a Text Mining, Machine Learning Document Classification System in R!](https://www.youtube.com/watch?v=j1V2McKbkLo)  
