@@ -21,3 +21,8 @@ Welcome to the Machine-Learning-Book wiki!
 ***
 **List of Resources:**  
 [Best Machine Learning Resources for Getting Started](http://machinelearningmastery.com/best-machine-learning-resources-for-getting-started/)  
+
+
+***
+MC:
+[How to Build a Text Mining, Machine Learning Document Classification System in R!](https://www.youtube.com/watch?v=j1V2McKbkLo)  
